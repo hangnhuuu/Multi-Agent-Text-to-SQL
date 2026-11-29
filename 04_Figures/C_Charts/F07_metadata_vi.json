@@ -1,0 +1,55 @@
+{
+  "figure_id": "F07",
+  "language": "Vietnamese",
+  "title": "Hiệu quả hiệu chỉnh SQL của Refiner",
+  "configurations": [
+    "C4",
+    "C5"
+  ],
+  "source_files": [
+    "results/c4/c4_refiner_checkpoint_v1.jsonl",
+    "results/c5/c5_dev_checkpoint_v1.jsonl",
+    "results/analysis/sample_level_ex_records_v1.csv"
+  ],
+  "source_sha256": {
+    "/content/drive/MyDrive/0. Classroom/3. NĂM 3/HK1(3)/Nhập môn Xử lý ngôn ngữ tự nhiên/bài báo nghiên cứu/mac_sql_lite_v3/results/c4/c4_refiner_checkpoint_v1.jsonl": "794da24b1f4c078aca6450c08f27f44b404126026947eb589ac39a6e2d4c5198",
+    "/content/drive/MyDrive/0. Classroom/3. NĂM 3/HK1(3)/Nhập môn Xử lý ngôn ngữ tự nhiên/bài báo nghiên cứu/mac_sql_lite_v3/results/c5/c5_dev_checkpoint_v1.jsonl": "facb28dfffc05dfe080d09e24655864539facab51a0421f67aa96d04e5ad2c1a",
+    "/content/drive/MyDrive/0. Classroom/3. NĂM 3/HK1(3)/Nhập môn Xử lý ngôn ngữ tự nhiên/bài báo nghiên cứu/mac_sql_lite_v3/results/analysis/sample_level_ex_records_v1.csv": "6cc77c5bbf5cd80b50db912594327c0e8a1ab6ab49b4e0d9be545dcf19ac534f"
+  },
+  "results": [
+    {
+      "configuration": "C4",
+      "attempts": 43,
+      "execution_ok_ex1": 8,
+      "execution_ok_ex0": 5,
+      "execution_failed": 30,
+      "execution_recovered": 13,
+      "recovery_percent": 30.23255813953488,
+      "ex1_percent": 18.6046511627907
+    },
+    {
+      "configuration": "C5",
+      "attempts": 31,
+      "execution_ok_ex1": 1,
+      "execution_ok_ex0": 2,
+      "execution_failed": 28,
+      "execution_recovered": 3,
+      "recovery_percent": 9.67741935483871,
+      "ex1_percent": 3.225806451612903
+    }
+  ],
+  "c5_trigger_field": "refiner_triggered",
+  "c5_initial_status_field": "initial_execution_status",
+  "c5_final_status_field": "final_execution_status",
+  "interpretation": {
+    "execution_success_is_not_ex_correctness": true,
+    "comparison_is_descriptive": true,
+    "different_triggered_sample_sets": true,
+    "c5_initial_ex_not_evaluated": true
+  },
+  "png_dpi": 300,
+  "source_integrity": "PASS",
+  "model_inference_rerun": false,
+  "sql_execution_rerun": false,
+  "official_evaluation_rerun": false
+}

@@ -1,0 +1,55 @@
+{
+  "figure_id": "F09",
+  "language": "Vietnamese",
+  "title": "Khả năng thực thi SQL và độ chính xác EX",
+  "configuration": "C5",
+  "samples": 300,
+  "sources": [
+    {
+      "path": "results/c5/c5_dev_checkpoint_v1.jsonl",
+      "sha256": "facb28dfffc05dfe080d09e24655864539facab51a0421f67aa96d04e5ad2c1a"
+    },
+    {
+      "path": "results/analysis/sample_level_ex_records_v1.csv",
+      "sha256": "6cc77c5bbf5cd80b50db912594327c0e8a1ab6ab49b4e0d9be545dcf19ac534f"
+    },
+    {
+      "path": "results/analysis/final_visualization_v1/tables/T09_c5_execution_vs_ex.csv",
+      "sha256": "6a65ff422efb6ede6ebd3b71e255629520968375bfd88cc07e22718829e0d458"
+    }
+  ],
+  "final_execution_status_field": "final_execution_status",
+  "execution_ok_ex1": 172,
+  "execution_ok_ex0": 100,
+  "execution_error_ex0": 28,
+  "execution_error_ex1": 0,
+  "execution_success_percent": 90.66666666666666,
+  "official_ex_percent": 57.333333333333336,
+  "executable_among_ex_failures_percent": 78.125,
+  "results": [
+    {
+      "outcome": "Thực thi thành công, EX = 1",
+      "count": 172,
+      "percentage": 57.333333333333336
+    },
+    {
+      "outcome": "Thực thi thành công, EX = 0",
+      "count": 100,
+      "percentage": 33.33333333333333
+    },
+    {
+      "outcome": "Lỗi thực thi, EX = 0",
+      "count": 28,
+      "percentage": 9.333333333333334
+    }
+  ],
+  "interpretation": {
+    "execution_success_not_equal_to_ex": true,
+    "executable_ex_failure_not_automatically_silent_error": true
+  },
+  "png_dpi": 300,
+  "source_integrity": "PASS",
+  "model_inference_rerun": false,
+  "sql_execution_rerun": false,
+  "official_evaluation_rerun": false
+}

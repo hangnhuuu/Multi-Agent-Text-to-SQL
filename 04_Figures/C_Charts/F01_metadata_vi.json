@@ -1,0 +1,87 @@
+{
+  "figure_id": "F01",
+  "version": 2,
+  "title": "Độ chính xác thực thi tổng thể",
+  "language": "vi",
+  "project": "MAC-SQL Lite v3.1",
+  "dataset": "Spider 1.0",
+  "evaluation_metric": "Official Test Suite EX",
+  "source_file": "results/analysis/sample_level_ex_records_v1.csv",
+  "source_sha256": "6cc77c5bbf5cd80b50db912594327c0e8a1ab6ab49b4e0d9be545dcf19ac534f",
+  "configurations": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "samples_per_configuration": 300,
+  "total_predictions": 1500,
+  "results": [
+    {
+      "configuration": "C1",
+      "total": 300,
+      "correct": 170,
+      "incorrect": 130,
+      "ex_percent": 56.6666666667
+    },
+    {
+      "configuration": "C2",
+      "total": 300,
+      "correct": 185,
+      "incorrect": 115,
+      "ex_percent": 61.6666666667
+    },
+    {
+      "configuration": "C3",
+      "total": 300,
+      "correct": 154,
+      "incorrect": 146,
+      "ex_percent": 51.3333333333
+    },
+    {
+      "configuration": "C4",
+      "total": 300,
+      "correct": 178,
+      "incorrect": 122,
+      "ex_percent": 59.3333333333
+    },
+    {
+      "configuration": "C5",
+      "total": 300,
+      "correct": 172,
+      "incorrect": 128,
+      "ex_percent": 57.3333333333
+    }
+  ],
+  "original_figures_found": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12"
+  ],
+  "original_figures_missing": [],
+  "outputs": {
+    "png": {
+      "file": "F01_Overall_EX_VI.png",
+      "dpi": 300,
+      "sha256": "199551a5ca20aad198c7dc0d77670f59205c45285bd26ebf90cb92846492f8b3"
+    },
+    "svg": {
+      "file": "F01_Overall_EX_VI.svg",
+      "sha256": "a76538dc71622ba3fc3706ec33ea34b8e06841d273677c40c856a0fd0e927873"
+    }
+  },
+  "source_integrity": "PASS",
+  "model_inference_rerun": false,
+  "sql_execution_rerun": false,
+  "evaluation_rerun": false
+}

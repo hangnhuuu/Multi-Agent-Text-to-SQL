@@ -1,0 +1,48 @@
+{
+  "figure_id": "F04",
+  "version": 1,
+  "language": "vi",
+  "title": "Hiệu quả cắt tỉa lược đồ của Selector",
+  "project": "MAC-SQL Lite v3.1",
+  "dataset": "Spider 1.0",
+  "configurations": [
+    "C2",
+    "C5"
+  ],
+  "samples_per_configuration": 300,
+  "reduction_metric": "Mean per-question table reduction percentage",
+  "source": {
+    "path": "results/analysis/final_visualization_v1/tables/T04_selector_summary.csv",
+    "sha256": "837d587d771b2005d44a50d5f52a44b9938015ae5985b2fb4f220d5f102b9c74"
+  },
+  "results": [
+    {
+      "configuration": "C2",
+      "mean_full_tables": 4.51,
+      "mean_used_tables": 1.777,
+      "mean_reduction_percent": 53.628
+    },
+    {
+      "configuration": "C5",
+      "mean_full_tables": 4.51,
+      "mean_used_tables": 1.76,
+      "mean_reduction_percent": 53.864
+    }
+  ],
+  "implementation_limitation": "C2 applies FK bridge expansion; C5 audits but does not apply expansion.",
+  "outputs": {
+    "png": {
+      "file": "F04_Selector_Schema_Reduction_VI.png",
+      "dpi": 300,
+      "sha256": "4ef7fc53cd1ac0104b48684c2dc20f281ed79a6e1d7012c427d14776aced3870"
+    },
+    "svg": {
+      "file": "F04_Selector_Schema_Reduction_VI.svg",
+      "sha256": "625623ef6932502fcb99df034412eef58cce8310cb74ac227786f2ef886aca53"
+    }
+  },
+  "source_integrity": "PASS",
+  "model_inference_rerun": false,
+  "sql_execution_rerun": false,
+  "evaluation_rerun": false
+}

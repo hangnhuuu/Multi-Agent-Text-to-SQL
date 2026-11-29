@@ -1,0 +1,84 @@
+{
+  "figure_id": "F11",
+  "language": "Vietnamese",
+  "title": "Khoảng tin cậy Bootstrap 95% của EX",
+  "configurations": 5,
+  "samples_per_configuration": 300,
+  "total_predictions": 1500,
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 42,
+    "confidence_level": 0.95,
+    "method": "percentile",
+    "sampling_unit": "question",
+    "rerun": false
+  },
+  "sources": [
+    {
+      "file": "results/analysis/statistical_analysis_v1/tables/T14_overall_EX_bootstrap_CI.csv",
+      "sha256": "5cd1c8045112c01bfa25bb075c20af6670690f02f4be8dc47e60df0f665a325a"
+    },
+    {
+      "file": "results/analysis/sample_level_ex_records_v1.csv",
+      "sha256": "6cc77c5bbf5cd80b50db912594327c0e8a1ab6ab49b4e0d9be545dcf19ac534f"
+    }
+  ],
+  "source_columns": {
+    "configuration": "configuration",
+    "ex": "EX_percent",
+    "ci_lower": "CI95_lower_percent",
+    "ci_upper": "CI95_upper_percent"
+  },
+  "results": [
+    {
+      "configuration": "C1",
+      "samples": 300,
+      "correct": 170,
+      "ex_percent": 56.6666666667,
+      "ci_lower_percent": 51.0,
+      "ci_upper_percent": 62.3333333333
+    },
+    {
+      "configuration": "C2",
+      "samples": 300,
+      "correct": 185,
+      "ex_percent": 61.6666666667,
+      "ci_lower_percent": 56.0,
+      "ci_upper_percent": 67.0
+    },
+    {
+      "configuration": "C3",
+      "samples": 300,
+      "correct": 154,
+      "ex_percent": 51.3333333333,
+      "ci_lower_percent": 45.6666666667,
+      "ci_upper_percent": 57.0
+    },
+    {
+      "configuration": "C4",
+      "samples": 300,
+      "correct": 178,
+      "ex_percent": 59.3333333333,
+      "ci_lower_percent": 53.6666666667,
+      "ci_upper_percent": 65.0
+    },
+    {
+      "configuration": "C5",
+      "samples": 300,
+      "correct": 172,
+      "ex_percent": 57.3333333333,
+      "ci_lower_percent": 51.6666666667,
+      "ci_upper_percent": 63.0
+    }
+  ],
+  "limitations": {
+    "pointwise_intervals": true,
+    "database_clustering_accounted": false,
+    "paired_significance_inferred_from_overlap": false
+  },
+  "png_dpi": 300,
+  "source_integrity": "PASS",
+  "model_inference_rerun": false,
+  "sql_execution_rerun": false,
+  "official_evaluation_rerun": false
+}

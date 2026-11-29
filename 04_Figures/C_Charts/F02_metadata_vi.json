@@ -1,0 +1,224 @@
+{
+  "figure_id": "F02",
+  "version": 1,
+  "language": "vi",
+  "title": "Độ chính xác thực thi theo mức độ khó",
+  "project": "MAC-SQL Lite v3.1",
+  "dataset": "Spider 1.0",
+  "evaluation_metric": "Official Test Suite EX",
+  "source_files": {
+    "C1": {
+      "path": "results/c1/official_eval/evaluation_output.txt",
+      "sha256": "bbf3bd08a2625a76f793fe2939d5eef6cbf8c25095ce1d6b384b148448f56ed0"
+    },
+    "C2": {
+      "path": "results/c2/c2_official_eval_output_v1.txt",
+      "sha256": "cde2c0f5ad4575f7e8988051d67bd97910c2b0fcc7aea9a1e730161de464a390"
+    },
+    "C3": {
+      "path": "results/c3/c3_official_eval_output_v1.txt",
+      "sha256": "b7a1d0b3fce11a0773e4cefcdc0d806f35017a13559c489b27513fdcbcfa9437"
+    },
+    "C4": {
+      "path": "results/c4/c4_official_eval_output_v1.txt",
+      "sha256": "792fb6c4d67950d0377174e7f28838dc5d444efa54c359e3ad7fdb1dcb322c0a"
+    },
+    "C5": {
+      "path": "results/c5/c5_official_eval_output_v1.txt",
+      "sha256": "2a1c51c42bd768756c5b47dc90ad9afcd1e6a0304f52f53d561016da5536025e"
+    }
+  },
+  "difficulty_counts": {
+    "easy": 75,
+    "medium": 131,
+    "hard": 46,
+    "extra": 48
+  },
+  "configurations": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "total_predictions": 1500,
+  "verified_difficulty_combinations": 20,
+  "count_reconstruction": "Integer counts reconstructed from rounded official EX and checked against frozen results.",
+  "results": [
+    {
+      "configuration": "C1",
+      "difficulty": "easy",
+      "total": 75,
+      "correct": 57,
+      "incorrect": 18,
+      "ex_percent": 76.0
+    },
+    {
+      "configuration": "C1",
+      "difficulty": "medium",
+      "total": 131,
+      "correct": 79,
+      "incorrect": 52,
+      "ex_percent": 60.3053435115
+    },
+    {
+      "configuration": "C1",
+      "difficulty": "hard",
+      "total": 46,
+      "correct": 14,
+      "incorrect": 32,
+      "ex_percent": 30.4347826087
+    },
+    {
+      "configuration": "C1",
+      "difficulty": "extra",
+      "total": 48,
+      "correct": 20,
+      "incorrect": 28,
+      "ex_percent": 41.6666666667
+    },
+    {
+      "configuration": "C2",
+      "difficulty": "easy",
+      "total": 75,
+      "correct": 59,
+      "incorrect": 16,
+      "ex_percent": 78.6666666667
+    },
+    {
+      "configuration": "C2",
+      "difficulty": "medium",
+      "total": 131,
+      "correct": 88,
+      "incorrect": 43,
+      "ex_percent": 67.1755725191
+    },
+    {
+      "configuration": "C2",
+      "difficulty": "hard",
+      "total": 46,
+      "correct": 16,
+      "incorrect": 30,
+      "ex_percent": 34.7826086957
+    },
+    {
+      "configuration": "C2",
+      "difficulty": "extra",
+      "total": 48,
+      "correct": 22,
+      "incorrect": 26,
+      "ex_percent": 45.8333333333
+    },
+    {
+      "configuration": "C3",
+      "difficulty": "easy",
+      "total": 75,
+      "correct": 54,
+      "incorrect": 21,
+      "ex_percent": 72.0
+    },
+    {
+      "configuration": "C3",
+      "difficulty": "medium",
+      "total": 131,
+      "correct": 71,
+      "incorrect": 60,
+      "ex_percent": 54.1984732824
+    },
+    {
+      "configuration": "C3",
+      "difficulty": "hard",
+      "total": 46,
+      "correct": 12,
+      "incorrect": 34,
+      "ex_percent": 26.0869565217
+    },
+    {
+      "configuration": "C3",
+      "difficulty": "extra",
+      "total": 48,
+      "correct": 17,
+      "incorrect": 31,
+      "ex_percent": 35.4166666667
+    },
+    {
+      "configuration": "C4",
+      "difficulty": "easy",
+      "total": 75,
+      "correct": 57,
+      "incorrect": 18,
+      "ex_percent": 76.0
+    },
+    {
+      "configuration": "C4",
+      "difficulty": "medium",
+      "total": 131,
+      "correct": 79,
+      "incorrect": 52,
+      "ex_percent": 60.3053435115
+    },
+    {
+      "configuration": "C4",
+      "difficulty": "hard",
+      "total": 46,
+      "correct": 18,
+      "incorrect": 28,
+      "ex_percent": 39.1304347826
+    },
+    {
+      "configuration": "C4",
+      "difficulty": "extra",
+      "total": 48,
+      "correct": 24,
+      "incorrect": 24,
+      "ex_percent": 50.0
+    },
+    {
+      "configuration": "C5",
+      "difficulty": "easy",
+      "total": 75,
+      "correct": 56,
+      "incorrect": 19,
+      "ex_percent": 74.6666666667
+    },
+    {
+      "configuration": "C5",
+      "difficulty": "medium",
+      "total": 131,
+      "correct": 90,
+      "incorrect": 41,
+      "ex_percent": 68.7022900763
+    },
+    {
+      "configuration": "C5",
+      "difficulty": "hard",
+      "total": 46,
+      "correct": 13,
+      "incorrect": 33,
+      "ex_percent": 28.2608695652
+    },
+    {
+      "configuration": "C5",
+      "difficulty": "extra",
+      "total": 48,
+      "correct": 13,
+      "incorrect": 35,
+      "ex_percent": 27.0833333333
+    }
+  ],
+  "outputs": {
+    "png": {
+      "file": "F02_EX_by_Difficulty_VI.png",
+      "dpi": 300,
+      "sha256": "60ebeaeb68674340f38f3cb048a7a6d26bc1f96da197397a09054e7d6b7a4484"
+    },
+    "svg": {
+      "file": "F02_EX_by_Difficulty_VI.svg",
+      "sha256": "8e7a9fb22582dde5d01abaef47905301f83450382a0f13e26fd26c51207ee971"
+    }
+  },
+  "source_integrity": "PASS",
+  "model_inference_rerun": false,
+  "sql_execution_rerun": false,
+  "evaluation_rerun": false
+}

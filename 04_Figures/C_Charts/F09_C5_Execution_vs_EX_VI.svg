@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="934.38pt" height="634.087656pt" viewBox="0 0 934.38 634.087656" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T10:22:58.288356</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 634.087656 
+L 934.38 634.087656 
+L 934.38 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 117.335307 404.444254 
+C 134.832627 413.129992 154.06942 417.748334 173.602887 417.952893 
+C 193.136353 418.157445 212.465635 413.942985 230.141014 405.625579 
+C 247.816394 397.308173 263.38464 385.101111 275.678119 369.919922 
+C 287.971599 354.738733 296.675104 336.972676 301.135829 317.954264 
+C 305.596555 298.93585 305.700144 279.152708 301.43881 260.088625 
+C 297.177484 241.024544 288.660516 223.168355 276.526684 207.859259 
+C 264.392852 192.550164 248.953278 180.180734 231.365965 171.678691 
+C 213.778651 163.176648 194.494533 158.76 174.959994 158.76 
+L 174.959996 205.416 
+C 187.462101 205.416 199.803937 208.242655 211.059817 213.683962 
+C 222.315698 219.12527 232.197025 227.041705 239.962678 236.839526 
+C 247.728331 246.637347 253.17919 258.065308 255.906438 270.26632 
+C 258.633692 282.467333 258.567395 295.128544 255.712531 307.300329 
+C 252.857666 319.472113 247.287423 330.842389 239.419596 340.55835 
+C 231.551769 350.274311 221.588092 358.086831 210.275849 363.409971 
+C 198.963606 368.73311 186.592866 371.430365 174.091447 371.299452 
+C 161.590029 371.168534 149.278481 368.212795 138.080197 362.653923 
+z
+" style="fill: #7db8a4; stroke: #ffffff; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 103.240467 180.413404 
+C 84.293287 193.001877 68.990255 210.359757 58.875753 230.735284 
+C 48.761251 251.110812 44.187381 273.794701 45.615736 296.497674 
+C 47.044091 319.200647 54.424946 341.132383 67.013419 360.079556 
+C 79.601892 379.026728 96.95978 394.32976 117.335307 404.444254 
+L 138.080197 362.653923 
+C 125.039859 356.180646 113.930811 346.386706 105.874188 334.260516 
+C 97.817566 322.134325 93.093818 308.098014 92.179671 293.568111 
+C 91.265524 279.038208 94.192801 264.520519 100.666082 251.480182 
+C 107.139363 238.439844 116.933304 227.330801 129.059499 219.274178 
+z
+" style="fill: #e5b76a; stroke: #ffffff; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 174.960002 158.76 
+C 162.270457 158.76 149.649431 160.623715 137.501482 164.291393 
+C 125.353533 167.959071 113.809857 173.391116 103.240467 180.413404 
+L 129.059499 219.274178 
+C 135.823909 214.779914 143.211861 211.303406 150.986549 208.956092 
+C 158.761236 206.608777 166.838693 205.416 174.960001 205.416 
+z
+" style="fill: #dfa0a0; stroke: #ffffff; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="278.424178" y="315.938552" transform="rotate(-0 278.424178 315.938552)">57,3%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="68.897703" y="298.344118" transform="rotate(-0 68.897703 298.344118)">33,3%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="144.244018" y="189.934991" transform="rotate(-0 144.244018 189.934991)">9,3%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 36px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="174.96" y="281.44575" transform="rotate(-0 174.96 281.44575)">300</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="174.96" y="311.939062" transform="rotate(-0 174.96 311.939062)">câu hỏi</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 420.0912 205.74 
+L 443.1114 205.74 
+L 443.1114 183.06 
+L 420.0912 183.06 
+z
+" clip-path="url(#p353fdd4532)" style="fill: #7db8a4; stroke: #64748b; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 420.0912 270.54 
+L 443.1114 270.54 
+L 443.1114 247.86 
+L 420.0912 247.86 
+z
+" clip-path="url(#p353fdd4532)" style="fill: #e5b76a; stroke: #64748b; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 420.0912 335.34 
+L 443.1114 335.34 
+L 443.1114 312.66 
+L 420.0912 312.66 
+z
+" clip-path="url(#p353fdd4532)" style="fill: #dfa0a0; stroke: #64748b; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 420.0912 158.76 
+L 911.1888 158.76 
+" clip-path="url(#p353fdd4532)" style="fill: none; stroke: #dce4ef; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 420.0912 369.36 
+L 911.1888 369.36 
+" clip-path="url(#p353fdd4532)" style="fill: none; stroke: #dce4ef; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="420.0912" y="142.56" transform="rotate(-0 420.0912 142.56)">Kết quả cuối cùng</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="793.53" y="142.56" transform="rotate(-0 793.53 142.56)">Số mẫu</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="911.1888" y="142.56" transform="rotate(-0 911.1888 142.56)">Tỷ lệ</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="455.9004" y="188.568" transform="rotate(-0 455.9004 188.568)">Thực thi thành công</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #475569" x="455.9004" y="211.248" transform="rotate(-0 455.9004 211.248)">EX = 1 — Đạt đánh giá</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="793.53" y="197.987187" transform="rotate(-0 793.53 197.987187)">172</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="911.1888" y="197.987187" transform="rotate(-0 911.1888 197.987187)">57,33%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="455.9004" y="253.368" transform="rotate(-0 455.9004 253.368)">Thực thi thành công</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #475569" x="455.9004" y="276.048" transform="rotate(-0 455.9004 276.048)">EX = 0 — Không đạt đánh giá</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="793.53" y="262.787187" transform="rotate(-0 793.53 262.787187)">100</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="911.1888" y="262.787187" transform="rotate(-0 911.1888 262.787187)">33,33%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="455.9004" y="318.168" transform="rotate(-0 455.9004 318.168)">Lỗi thực thi</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #475569" x="455.9004" y="340.848" transform="rotate(-0 455.9004 340.848)">EX = 0 — Không đạt đánh giá</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="793.53" y="327.587187" transform="rotate(-0 793.53 327.587187)">28</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="911.1888" y="327.587187" transform="rotate(-0 911.1888 327.587187)">9,33%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="420.0912" y="398.52" transform="rotate(-0 420.0912 398.52)">Tổng cộng</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="793.53" y="398.52" transform="rotate(-0 793.53 398.52)">300</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="911.1888" y="398.52" transform="rotate(-0 911.1888 398.52)">100%</text>
+   </g>
+  </g>
+  <g id="text_24">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="441.18" y="36.495469" transform="rotate(-0 441.18 36.495469)">KHẢ NĂNG THỰC THI SQL VÀ ĐỘ CHÍNH XÁC EX</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="441.18" y="61.56" transform="rotate(-0 441.18 61.56)">MAC-SQL Lite v3.1 — Cấu hình C5</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="190.62" y="466.56" transform="rotate(-0 190.62 466.56)">Tỷ lệ thực thi thành công</text>
+  </g>
+  <g id="text_27">
+   <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #39866b" x="190.62" y="498.96" transform="rotate(-0 190.62 498.96)">90,67%</text>
+  </g>
+  <g id="text_28">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="691.74" y="466.56" transform="rotate(-0 691.74 466.56)">Độ chính xác thực thi Test Suite (EX)</text>
+  </g>
+  <g id="text_29">
+   <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="691.74" y="498.96" transform="rotate(-0 691.74 498.96)">57,33%</text>
+  </g>
+  <g id="text_30">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="441.18" y="541.08" transform="rotate(-0 441.18 541.08)">100/128 mẫu không đạt EX vẫn có khả năng thực thi SQL (78,13%).</text>
+  </g>
+  <g id="text_31">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="441.18" y="570.24" transform="rotate(-0 441.18 570.24)">Thực thi thành công không đồng nghĩa với kết quả truy vấn chính xác.</text>
+  </g>
+  <g id="text_32">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="441.18" y="592.92" transform="rotate(-0 441.18 592.92)">Không mặc định mọi trường hợp thực thi thành công nhưng EX = 0 là lỗi ngữ nghĩa.</text>
+  </g>
+  <g id="text_33">
+   <text style="font-style: italic; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="441.18" y="618.84" transform="rotate(-0 441.18 618.84)">Nguồn: Trạng thái thực thi cuối C5 và kết quả Test Suite EX cấp mẫu.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p353fdd4532">
+   <rect x="409.86" y="126.36" width="511.56" height="324"/>
+  </clipPath>
+ </defs>
+</svg>

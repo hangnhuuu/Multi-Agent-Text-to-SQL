@@ -1,0 +1,113 @@
+{
+  "figure_id": "F05",
+  "version": 2,
+  "language": "vi",
+  "title": "So sánh thời gian xử lý",
+  "project": "MAC-SQL Lite v3.1",
+  "dataset": "Spider 1.0",
+  "model": "Qwen2.5-Coder-3B-Instruct",
+  "precision": "FP16",
+  "gpu": "Tesla T4",
+  "samples_per_configuration": 300,
+  "sources": [
+    {
+      "path": "results/analysis/final_visualization_v1/tables/T05_pipeline_runtime.csv",
+      "sha256": "a9216244e274d6d71484d733bb2e2b815bee6e6223ce66afa86dfae555299a6c"
+    },
+    {
+      "path": "results/c1/c1_summary_v1.json",
+      "sha256": "ecf01cd359db2386420931bc918b3179d247d7bda7f568a3fc5b394ae302f891"
+    },
+    {
+      "path": "results/c4/c4_refiner_checkpoint_v1.jsonl",
+      "sha256": "794da24b1f4c078aca6450c08f27f44b404126026947eb589ac39a6e2d4c5198"
+    }
+  ],
+  "runtime_sources": {
+    "C1": {
+      "file": "results/c1/c1_summary_v1.json",
+      "field": "inference.total_seconds"
+    },
+    "C2": "T05.total_seconds",
+    "C3": "T05.total_seconds",
+    "C4": "C1 + sum(refiner_inference_seconds)",
+    "C5": "T05.total_seconds"
+  },
+  "results": [
+    {
+      "configuration": "C1",
+      "samples": 300,
+      "total_seconds": 468.8769,
+      "total_minutes": 7.814615,
+      "seconds_per_question": 1.562923,
+      "runtime_vs_c1": 1.0
+    },
+    {
+      "configuration": "C2",
+      "samples": 300,
+      "total_seconds": 659.169,
+      "total_minutes": 10.98615,
+      "seconds_per_question": 2.19723,
+      "runtime_vs_c1": 1.4058466092
+    },
+    {
+      "configuration": "C3",
+      "samples": 300,
+      "total_seconds": 3427.649,
+      "total_minutes": 57.1274833333,
+      "seconds_per_question": 11.4254966667,
+      "runtime_vs_c1": 7.3103388117
+    },
+    {
+      "configuration": "C4",
+      "samples": 300,
+      "total_seconds": 587.189031869,
+      "total_minutes": 9.7864838645,
+      "seconds_per_question": 1.9572967729,
+      "runtime_vs_c1": 1.2523309036
+    },
+    {
+      "configuration": "C5",
+      "samples": 300,
+      "total_seconds": 3642.428,
+      "total_minutes": 60.7071333333,
+      "seconds_per_question": 12.1414266667,
+      "runtime_vs_c1": 7.7684100027
+    }
+  ],
+  "c4_runtime_accounting": {
+    "baseline_seconds": 468.8769,
+    "refiner_seconds": 118.31213186898822,
+    "equivalent_seconds": 587.1890318689882,
+    "repair_attempts": 43,
+    "independent_end_to_end_measurement": false
+  },
+  "limitations": [
+    "T05 contains only C2, C3 and C5.",
+    "C1 is obtained from its original records.",
+    "C4 reuses C1 predictions.",
+    "C4 equivalent runtime is calculated from C1 inference and Refiner inference.",
+    "Timing boundaries may differ between configurations.",
+    "Not a uniform end-to-end latency benchmark.",
+    "Official Test Suite evaluation time is excluded."
+  ],
+  "outputs": {
+    "png": {
+      "file": "F05_Pipeline_Runtime_VI.png",
+      "dpi": 300,
+      "image_size": [
+        3414,
+        2463
+      ],
+      "sha256": "e76bf6c7789a984198b55ca4bbfb8a555aa41adc54cc6da09df22f1b357ce480"
+    },
+    "svg": {
+      "file": "F05_Pipeline_Runtime_VI.svg",
+      "sha256": "07fdf3bc9aeb9a218336ae6dc6133e6d2568a209ca094aa3599943ca0238b7cf"
+    }
+  },
+  "source_integrity": "PASS",
+  "model_inference_rerun": false,
+  "sql_execution_rerun": false,
+  "evaluation_rerun": false
+}

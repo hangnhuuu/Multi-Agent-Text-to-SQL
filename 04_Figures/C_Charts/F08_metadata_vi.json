@@ -1,0 +1,63 @@
+{
+  "figure_id": "F08",
+  "language": "Vietnamese",
+  "title": "Phân bố các nhóm lỗi thực thi SQL",
+  "configurations": [
+    "C4",
+    "C5"
+  ],
+  "source_file": "results/analysis/final_visualization_v1/tables/T08_execution_error_distribution.csv",
+  "source_sha256": "fcdf07b17d36edec2287334c78ea916c6fb9e1f964ec33d013152e46f23277f3",
+  "error_stage": "initial_execution",
+  "total_error_events": 74,
+  "unique_questions": 61,
+  "c4_error_events": 43,
+  "c5_error_events": 31,
+  "dominant_error_code": "E03",
+  "dominant_error_count": 67,
+  "dominant_error_percentage": 90.54054054054053,
+  "results": [
+    {
+      "error_code": "E02",
+      "error_type_vi": "Không tồn tại bảng",
+      "C4": 3,
+      "C5": 1,
+      "total": 4,
+      "percentage": 5.405405405405405
+    },
+    {
+      "error_code": "E03",
+      "error_type_vi": "Không tồn tại cột hoặc bí danh",
+      "C4": 40,
+      "C5": 27,
+      "total": 67,
+      "percentage": 90.54054054054053
+    },
+    {
+      "error_code": "E04",
+      "error_type_vi": "Tham chiếu cột không rõ ràng",
+      "C4": 0,
+      "C5": 2,
+      "total": 2,
+      "percentage": 2.7027027027027026
+    },
+    {
+      "error_code": "E06",
+      "error_type_vi": "Lỗi hàm tổng hợp hoặc hàm cửa sổ",
+      "C4": 0,
+      "C5": 1,
+      "total": 1,
+      "percentage": 1.3513513513513513
+    }
+  ],
+  "interpretation": {
+    "error_events_are_not_unique_questions": true,
+    "execution_symptoms_not_root_causes": true,
+    "comparison_is_descriptive": true
+  },
+  "png_dpi": 300,
+  "source_integrity": "PASS",
+  "model_inference_rerun": false,
+  "sql_execution_rerun": false,
+  "official_evaluation_rerun": false
+}

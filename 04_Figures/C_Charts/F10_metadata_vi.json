@@ -1,0 +1,102 @@
+{
+  "figure_id": "F10",
+  "language": "Vietnamese",
+  "title": "Sự thay đổi kết quả EX theo từng mẫu",
+  "samples_per_configuration": 300,
+  "configurations": 5,
+  "total_predictions": 1500,
+  "primary_comparisons": 7,
+  "source": "results/analysis/sample_level_ex_records_v1.csv",
+  "source_sha256": "6cc77c5bbf5cd80b50db912594327c0e8a1ab6ab49b4e0d9be545dcf19ac534f",
+  "results": [
+    {
+      "reference": "C1",
+      "target": "C2",
+      "comparison": "C1 → C2",
+      "both_wrong": 103,
+      "gain": 27,
+      "loss": 12,
+      "both_correct": 158,
+      "net_change": 15,
+      "delta_ex_pp": 5.0
+    },
+    {
+      "reference": "C1",
+      "target": "C3",
+      "comparison": "C1 → C3",
+      "both_wrong": 93,
+      "gain": 37,
+      "loss": 53,
+      "both_correct": 117,
+      "net_change": -16,
+      "delta_ex_pp": -5.333333333333334
+    },
+    {
+      "reference": "C1",
+      "target": "C4",
+      "comparison": "C1 → C4",
+      "both_wrong": 122,
+      "gain": 8,
+      "loss": 0,
+      "both_correct": 170,
+      "net_change": 8,
+      "delta_ex_pp": 2.666666666666667
+    },
+    {
+      "reference": "C1",
+      "target": "C5",
+      "comparison": "C1 → C5",
+      "both_wrong": 88,
+      "gain": 42,
+      "loss": 40,
+      "both_correct": 130,
+      "net_change": 2,
+      "delta_ex_pp": 0.6666666666666667
+    },
+    {
+      "reference": "C2",
+      "target": "C5",
+      "comparison": "C2 → C5",
+      "both_wrong": 93,
+      "gain": 22,
+      "loss": 35,
+      "both_correct": 150,
+      "net_change": -13,
+      "delta_ex_pp": -4.333333333333334
+    },
+    {
+      "reference": "C3",
+      "target": "C5",
+      "comparison": "C3 → C5",
+      "both_wrong": 106,
+      "gain": 40,
+      "loss": 22,
+      "both_correct": 132,
+      "net_change": 18,
+      "delta_ex_pp": 6.0
+    },
+    {
+      "reference": "C4",
+      "target": "C5",
+      "comparison": "C4 → C5",
+      "both_wrong": 82,
+      "gain": 40,
+      "loss": 46,
+      "both_correct": 132,
+      "net_change": -6,
+      "delta_ex_pp": -2.0
+    }
+  ],
+  "interpretation": {
+    "gain": "EX 0 to 1",
+    "loss": "EX 1 to 0",
+    "net_change": "gain minus loss",
+    "descriptive_only": true,
+    "causal_claim": false
+  },
+  "png_dpi": 300,
+  "source_integrity": "PASS",
+  "model_inference_rerun": false,
+  "sql_execution_rerun": false,
+  "official_evaluation_rerun": false
+}

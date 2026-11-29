@@ -1,0 +1,77 @@
+{
+  "figure_id": "F03",
+  "version": 2,
+  "language": "vi",
+  "title": "Chênh lệch EX so với cấu hình cơ sở",
+  "project": "MAC-SQL Lite v3.1",
+  "dataset": "Spider 1.0",
+  "metric": "Official Test Suite EX",
+  "baseline": "C1",
+  "baseline_ex_percent": 56.666666666666664,
+  "unit": "percentage_points",
+  "sample_count_per_configuration": 300,
+  "total_predictions": 1500,
+  "source": {
+    "path": "results/analysis/sample_level_ex_records_v1.csv",
+    "sha256": "6cc77c5bbf5cd80b50db912594327c0e8a1ab6ab49b4e0d9be545dcf19ac534f"
+  },
+  "results": [
+    {
+      "configuration": "C1",
+      "total": 300,
+      "correct": 170,
+      "ex_percent": 56.6666666667,
+      "delta_pp": 0.0,
+      "delta_correct": 0
+    },
+    {
+      "configuration": "C2",
+      "total": 300,
+      "correct": 185,
+      "ex_percent": 61.6666666667,
+      "delta_pp": 5.0,
+      "delta_correct": 15
+    },
+    {
+      "configuration": "C3",
+      "total": 300,
+      "correct": 154,
+      "ex_percent": 51.3333333333,
+      "delta_pp": -5.3333333333,
+      "delta_correct": -16
+    },
+    {
+      "configuration": "C4",
+      "total": 300,
+      "correct": 178,
+      "ex_percent": 59.3333333333,
+      "delta_pp": 2.6666666667,
+      "delta_correct": 8
+    },
+    {
+      "configuration": "C5",
+      "total": 300,
+      "correct": 172,
+      "ex_percent": 57.3333333333,
+      "delta_pp": 0.6666666667,
+      "delta_correct": 2
+    }
+  ],
+  "interpretation": "Descriptive differences only; not evidence of statistical significance.",
+  "outputs": {
+    "png": {
+      "file": "F03_Delta_vs_Baseline_VI.png",
+      "dpi": 300,
+      "sha256": "9a7e72b01821df1c02ea0344b570690a2e3a14124d7030733bef9bdb807e5ecc"
+    },
+    "svg": {
+      "file": "F03_Delta_vs_Baseline_VI.svg",
+      "sha256": "e610ab077230387f1be196e962a2f0ddb1be81853c8ceb59e63a94c91c657a5d"
+    }
+  },
+  "source_integrity": "PASS",
+  "model_inference_rerun": false,
+  "sql_execution_rerun": false,
+  "evaluation_rerun": false,
+  "layout_revision": "Adjusted title spacing and chart margins."
+}

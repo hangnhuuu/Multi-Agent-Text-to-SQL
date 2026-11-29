@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="915.84pt" height="566.663672pt" viewBox="0 0 915.84 566.663672" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T10:14:40.129955</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 566.663672 
+L 915.84 566.663672 
+L 915.84 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 234.493797 151.147488 
+C 225.582637 146.819575 216.210313 143.513826 206.555823 141.293373 
+C 196.901334 139.072919 187.026537 137.952 177.119994 137.952 
+L 177.119996 186.54336 
+C 183.361118 186.54336 189.58224 187.249539 195.664569 188.648425 
+C 201.746897 190.04731 207.651461 192.129932 213.265492 194.856517 
+z
+" style="fill: #79b6a0; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 61.685254 206.655225 
+C 55.467016 218.11715 50.990462 230.441553 48.403098 243.222311 
+C 45.815734 256.003067 45.146319 269.098227 46.416898 282.0762 
+C 47.687476 295.054172 50.883941 307.77082 55.900956 319.807087 
+C 60.91797 331.843354 67.699815 343.065566 76.022984 353.103845 
+C 84.346154 363.142123 94.11818 371.884994 105.017073 379.044348 
+C 115.915963 386.203703 127.820638 391.70001 140.338786 395.352145 
+C 152.856934 399.00428 165.849532 400.771678 178.888372 400.596094 
+C 191.927212 400.42051 204.867479 398.303884 217.282743 394.315985 
+C 229.698007 390.328086 241.450353 384.513204 252.152504 377.062963 
+C 262.854655 369.612721 272.387746 360.609859 280.437578 350.351088 
+C 288.487411 340.092317 294.964599 328.691589 299.655681 316.524587 
+C 304.346763 304.357584 307.199637 291.559477 308.120283 278.551994 
+C 309.040937 265.544512 308.019125 252.472127 305.088545 239.765678 
+C 302.157965 227.05923 297.35115 214.859808 290.826517 203.569487 
+C 284.301885 192.279167 276.131935 182.023347 266.58585 173.139968 
+C 257.039766 164.256589 246.223595 156.844335 234.493797 151.147488 
+L 213.265492 194.856517 
+C 220.655265 198.445531 227.469452 203.115251 233.483486 208.71178 
+C 239.497519 214.308308 244.644587 220.769475 248.755106 227.882377 
+C 252.865624 234.995279 255.893918 242.680915 257.740183 250.685977 
+C 259.586449 258.69104 260.23019 266.926643 259.650178 275.121356 
+C 259.070171 283.31607 257.272861 291.378878 254.317479 299.04409 
+C 251.362098 306.709301 247.281469 313.89176 242.210074 320.354785 
+C 237.13868 326.817811 231.132833 332.489614 224.390478 337.183266 
+C 217.648123 341.876919 210.244144 345.540294 202.422528 348.05267 
+C 194.600912 350.565047 186.448543 351.898521 178.234075 352.009139 
+C 170.019605 352.119757 161.834268 351.006296 153.947835 348.705452 
+C 146.061402 346.404607 138.561457 342.941933 131.695156 338.431539 
+C 124.828853 333.921146 118.672477 328.413138 113.42888 322.089022 
+C 108.185283 315.764907 103.912721 308.694913 100.752002 301.112065 
+C 97.591283 293.529217 95.57751 285.517728 94.777046 277.341606 
+C 93.976581 269.165483 94.398312 260.915532 96.028352 252.863656 
+C 97.658391 244.811779 100.47862 237.047405 104.39611 229.826392 
+z
+" style="fill: #e5b66b; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 158.737303 139.244927 
+C 138.419396 142.117213 119.05464 149.711924 102.201256 161.41793 
+C 85.347873 173.123936 71.470336 188.618609 61.685254 206.655225 
+L 104.39611 229.826392 
+C 110.560712 218.463324 119.30356 208.70168 129.921192 201.326896 
+C 140.538823 193.952112 152.73862 189.167444 165.538901 187.357904 
+z
+" style="fill: #8eafd8; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 175.389366 137.963405 
+C 172.603943 138.000117 169.820393 138.125432 167.042942 138.339184 
+C 164.26549 138.552937 161.495543 138.855002 158.737303 139.244927 
+L 165.538901 187.357904 
+C 167.276592 187.112252 169.021659 186.92195 170.771453 186.787286 
+C 172.521247 186.652622 174.274884 186.573674 176.0297 186.550545 
+z
+" style="fill: #b19dcd; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 177.120064 137.952 
+C 176.831606 137.952 176.543148 137.952947 176.254696 137.954849 
+C 175.966244 137.956751 175.677799 137.959601 175.389366 137.963405 
+L 176.0297 186.550545 
+C 176.211413 186.548148 176.393134 186.546353 176.574859 186.545155 
+C 176.756583 186.543957 176.938312 186.54336 177.12004 186.54336 
+z
+" style="fill: #94a3b8; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="177.12" y="256.545645" transform="rotate(-0 177.12 256.545645)">60,71</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="177.12" y="284.225302" transform="rotate(-0 177.12 284.225302)">phút</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="177.12" y="308.324732" transform="rotate(-0 177.12 308.324732)">Tổng thời gian C5</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="201.110208" y="168.282153" transform="rotate(-0 201.110208 168.282153)">7,2%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="209.852636" y="374.495574" transform="rotate(-0 209.852636 374.495574)">75,7%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="116.061262" y="184.68364" transform="rotate(-0 116.061262 184.68364)">14,9%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 418.8384 173.41056 
+L 437.60736 173.41056 
+L 437.60736 157.6512 
+L 418.8384 157.6512 
+z
+" clip-path="url(#p218ab70a91)" style="fill: #79b6a0; stroke: #64748b; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 418.8384 221.01696 
+L 437.60736 221.01696 
+L 437.60736 205.2576 
+L 418.8384 205.2576 
+z
+" clip-path="url(#p218ab70a91)" style="fill: #e5b66b; stroke: #64748b; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 418.8384 268.62336 
+L 437.60736 268.62336 
+L 437.60736 252.864 
+L 418.8384 252.864 
+z
+" clip-path="url(#p218ab70a91)" style="fill: #8eafd8; stroke: #64748b; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 418.8384 316.22976 
+L 437.60736 316.22976 
+L 437.60736 300.4704 
+L 418.8384 300.4704 
+z
+" clip-path="url(#p218ab70a91)" style="fill: #b19dcd; stroke: #64748b; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 418.8384 363.83616 
+L 437.60736 363.83616 
+L 437.60736 348.0768 
+L 418.8384 348.0768 
+z
+" clip-path="url(#p218ab70a91)" style="fill: #94a3b8; stroke: #64748b; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 418.8384 137.952 
+L 893.0016 137.952 
+" clip-path="url(#p218ab70a91)" style="fill: none; stroke: #cbd5e1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 418.8384 395.6832 
+L 893.0016 395.6832 
+" clip-path="url(#p218ab70a91)" style="fill: none; stroke: #cbd5e1; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="418.8384" y="124.8192" transform="rotate(-0 418.8384 124.8192)">Thành phần</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="784.3392" y="124.8192" transform="rotate(-0 784.3392 124.8192)">Thời gian (s)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="893.0016" y="124.8192" transform="rotate(-0 893.0016 124.8192)">Tỷ trọng</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="448.4736" y="166.87221" transform="rotate(-0 448.4736 166.87221)">Selector</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #475569" x="448.4736" y="182.836608" transform="rotate(-0 448.4736 182.836608)">Tác tử lựa chọn — 300 lượt gọi</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="784.3392" y="170.81205" transform="rotate(-0 784.3392 170.81205)">262,10</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="893.0016" y="170.81205" transform="rotate(-0 893.0016 170.81205)">7,20%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="448.4736" y="214.47861" transform="rotate(-0 448.4736 214.47861)">Decomposer</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #475569" x="448.4736" y="230.443008" transform="rotate(-0 448.4736 230.443008)">Tác tử phân rã — 300 lượt gọi</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="784.3392" y="218.41845" transform="rotate(-0 784.3392 218.41845)">2.757,88</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="893.0016" y="218.41845" transform="rotate(-0 893.0016 218.41845)">75,72%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="448.4736" y="262.08501" transform="rotate(-0 448.4736 262.08501)">SQL Generator</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #475569" x="448.4736" y="278.001166" transform="rotate(-0 448.4736 278.001166)">Bộ sinh SQL — 300 lượt gọi</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="784.3392" y="266.02485" transform="rotate(-0 784.3392 266.02485)">541,03</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="893.0016" y="266.02485" transform="rotate(-0 893.0016 266.02485)">14,85%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="448.4736" y="309.69141" transform="rotate(-0 448.4736 309.69141)">Refiner</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #475569" x="448.4736" y="325.655808" transform="rotate(-0 448.4736 325.655808)">Tác tử hiệu chỉnh — 31 lượt gọi</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="784.3392" y="313.63125" transform="rotate(-0 784.3392 313.63125)">73,77</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="893.0016" y="313.63125" transform="rotate(-0 893.0016 313.63125)">2,03%</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="448.4736" y="358.17156" transform="rotate(-0 448.4736 358.17156)">Thời gian chưa phân bổ</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #475569" x="448.4736" y="373.213966" transform="rotate(-0 448.4736 373.213966)">Chưa xác định nguyên nhân</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="784.3392" y="361.23765" transform="rotate(-0 784.3392 361.23765)">7,64</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="893.0016" y="361.23765" transform="rotate(-0 893.0016 361.23765)">0,21%</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="418.8384" y="418.6656" transform="rotate(-0 418.8384 418.6656)">Tổng cộng</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="784.3392" y="418.6656" transform="rotate(-0 784.3392 418.6656)">3.642,43</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e293b" x="893.0016" y="418.6656" transform="rotate(-0 893.0016 418.6656)">100%</text>
+   </g>
+  </g>
+  <g id="text_33">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="429.12" y="33.649219" transform="rotate(-0 429.12 33.649219)">PHÂN BỔ THỜI GIAN XỬ LÝ TRONG C5</text>
+  </g>
+  <g id="text_34">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="429.12" y="47.52" transform="rotate(-0 429.12 47.52)">MAC-SQL Lite v3.1 — Cấu hình kết hợp ba tác tử</text>
+  </g>
+  <g id="text_35">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="429.12" y="468" transform="rotate(-0 429.12 468)">Decomposer chiếm 75,72% tổng thời gian xử lý C5.</text>
+  </g>
+  <g id="text_36">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="429.12" y="499.68" transform="rotate(-0 429.12 499.68)">Phần thời gian chưa phân bổ (7,64 giây) không được quy cho bất kỳ tác tử nào.</text>
+  </g>
+  <g id="text_37">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="429.12" y="525.6" transform="rotate(-0 429.12 525.6)">300 câu hỏi Spider | 931 lượt gọi mô hình | Qwen2.5-Coder-3B-Instruct | Tesla T4</text>
+  </g>
+  <g id="text_38">
+   <text style="font-style: italic; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="429.12" y="551.52" transform="rotate(-0 429.12 551.52)">Nguồn: Thống kê thời gian thành phần C5 và bảng đối chiếu tổng thời gian thực nghiệm.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p218ab70a91">
+   <rect x="408.96" y="105.12" width="493.92" height="328.32"/>
+  </clipPath>
+ </defs>
+</svg>

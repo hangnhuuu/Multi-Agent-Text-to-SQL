@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="821.52pt" height="614.287656pt" viewBox="0 0 821.52 614.287656" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T10:21:10.853793</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 614.287656 
+L 821.52 614.287656 
+L 821.52 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 182.16 453.312 
+L 808.56 453.312 
+L 808.56 161.856 
+L 182.16 161.856 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 182.16 453.312 
+L 182.16 161.856 
+" clip-path="url(#p3d7736c008)" style="fill: none; stroke: #dce4ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m6df41b264d" d="M 0 0 
+L 0 3.5 
+" style="stroke: #475569; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m6df41b264d" x="182.16" y="453.312" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="182.16" y="469.430125" transform="rotate(-0 182.16 469.430125)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 294.017143 453.312 
+L 294.017143 161.856 
+" clip-path="url(#p3d7736c008)" style="fill: none; stroke: #dce4ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m6df41b264d" x="294.017143" y="453.312" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="294.017143" y="469.430125" transform="rotate(-0 294.017143 469.430125)">15</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 405.874286 453.312 
+L 405.874286 161.856 
+" clip-path="url(#p3d7736c008)" style="fill: none; stroke: #dce4ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m6df41b264d" x="405.874286" y="453.312" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="405.874286" y="469.430125" transform="rotate(-0 405.874286 469.430125)">30</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 517.731429 453.312 
+L 517.731429 161.856 
+" clip-path="url(#p3d7736c008)" style="fill: none; stroke: #dce4ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m6df41b264d" x="517.731429" y="453.312" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="517.731429" y="469.430125" transform="rotate(-0 517.731429 469.430125)">45</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 629.588571 453.312 
+L 629.588571 161.856 
+" clip-path="url(#p3d7736c008)" style="fill: none; stroke: #dce4ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m6df41b264d" x="629.588571" y="453.312" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="629.588571" y="469.430125" transform="rotate(-0 629.588571 469.430125)">60</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 741.445714 453.312 
+L 741.445714 161.856 
+" clip-path="url(#p3d7736c008)" style="fill: none; stroke: #dce4ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m6df41b264d" x="741.445714" y="453.312" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="741.445714" y="469.430125" transform="rotate(-0 741.445714 469.430125)">75</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="495.36" y="497.172625" transform="rotate(-0 495.36 497.172625)">Số lượt lỗi thực thi SQL</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #475569" transform="translate(24.51 192.550228)">E03 — Không tồn tại cột</text>
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #475569" transform="translate(92.499375 206.205853)">hoặc bí danh</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #475569" x="170.16" y="274.585972" transform="rotate(-0 170.16 274.585972)">E02 — Không tồn tại bảng</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #475569" transform="translate(34.905 344.527966)">E04 — Tham chiếu cột</text>
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #475569" transform="translate(85.8975 358.541341)">không rõ ràng</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16"/>
+     <g id="text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #475569" transform="translate(22.393125 420.804647)">E06 — Lỗi hàm tổng hợp</text>
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #475569" transform="translate(68.02125 435.326522)">hoặc hàm cửa sổ</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 182.16 453.312 
+L 808.56 453.312 
+" style="fill: none; stroke: #64748b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 182.16 175.104 
+L 480.445714 175.104 
+L 480.445714 211.650207 
+L 182.16 211.650207 
+z
+" clip-path="url(#p3d7736c008)" style="fill: #b39fcc; stroke: #64748b; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 182.16 251.241931 
+L 204.531429 251.241931 
+L 204.531429 287.788138 
+L 182.16 287.788138 
+z
+" clip-path="url(#p3d7736c008)" style="fill: #b39fcc; stroke: #64748b; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 182.16 327.379862 
+L 182.16 327.379862 
+L 182.16 363.926069 
+L 182.16 363.926069 
+z
+" clip-path="url(#p3d7736c008)" style="fill: #b39fcc; stroke: #64748b; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 182.16 403.517793 
+L 182.16 403.517793 
+L 182.16 440.064 
+L 182.16 440.064 
+z
+" clip-path="url(#p3d7736c008)" style="fill: #b39fcc; stroke: #64748b; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 480.445714 175.104 
+L 681.788571 175.104 
+L 681.788571 211.650207 
+L 480.445714 211.650207 
+z
+" clip-path="url(#p3d7736c008)" style="fill: #91b2d6; stroke: #64748b; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 204.531429 251.241931 
+L 211.988571 251.241931 
+L 211.988571 287.788138 
+L 204.531429 287.788138 
+z
+" clip-path="url(#p3d7736c008)" style="fill: #91b2d6; stroke: #64748b; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 182.16 327.379862 
+L 197.074286 327.379862 
+L 197.074286 363.926069 
+L 182.16 363.926069 
+z
+" clip-path="url(#p3d7736c008)" style="fill: #91b2d6; stroke: #64748b; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 182.16 403.517793 
+L 189.617143 403.517793 
+L 189.617143 440.064 
+L 182.16 440.064 
+z
+" clip-path="url(#p3d7736c008)" style="fill: #91b2d6; stroke: #64748b; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="331.302857" y="196.688353" transform="rotate(-0 331.302857 196.688353)">40</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="581.117143" y="196.688353" transform="rotate(-0 581.117143 196.688353)">27</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="691.482857" y="196.688353" transform="rotate(-0 691.482857 196.688353)">67 (90,5%)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="221.682857" y="272.826284" transform="rotate(-0 221.682857 272.826284)">4 (5,4%)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #475569" x="221.682857" y="292.714463" transform="rotate(-0 221.682857 292.714463)">C4: 3 | C5: 1</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="206.768571" y="348.964216" transform="rotate(-0 206.768571 348.964216)">2 (2,7%)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #475569" x="206.768571" y="368.852394" transform="rotate(-0 206.768571 368.852394)">C4: 0 | C5: 2</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="199.311429" y="425.102147" transform="rotate(-0 199.311429 425.102147)">1 (1,4%)</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #475569" x="199.311429" y="444.990325" transform="rotate(-0 199.311429 444.990325)">C4: 0 | C5: 1</text>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="359.64" y="37.480156" transform="rotate(-0 359.64 37.480156)">PHÂN BỐ CÁC NHÓM LỖI THỰC THI SQL</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="359.64" y="60.48" transform="rotate(-0 359.64 60.48)">MAC-SQL Lite v3.1 — So sánh lỗi ban đầu trong C4 và C5</text>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="359.64" y="510.336" transform="rotate(-0 359.64 510.336)">Lỗi cột hoặc bí danh chiếm 67/74 lượt lỗi (90,54%).</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="359.64" y="538.848" transform="rotate(-0 359.64 538.848)">74 lượt lỗi thuộc 61 câu hỏi khác nhau; một câu hỏi có thể xuất hiện ở cả C4 và C5.</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="359.64" y="567.36" transform="rotate(-0 359.64 567.36)">Các nhóm lỗi phản ánh triệu chứng thực thi, không khẳng định nguyên nhân gốc.</text>
+  </g>
+  <g id="text_26">
+   <text style="font-style: italic; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="359.64" y="599.04" transform="rotate(-0 359.64 599.04)">Nguồn: Thống kê lỗi SQLite ban đầu trong thực nghiệm C4 và C5.</text>
+  </g>
+  <g id="legend_1">
+   <g id="patch_12">
+    <path d="M 157.828125 123.009 
+L 181.828125 123.009 
+L 181.828125 114.609 
+L 157.828125 114.609 
+z
+" style="fill: #b39fcc; stroke: #64748b; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="191.428125" y="123.009" transform="rotate(-0 191.428125 123.009)">C4 — Refiner (43 lượt lỗi)</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 372.8025 123.009 
+L 396.8025 123.009 
+L 396.8025 114.609 
+L 372.8025 114.609 
+z
+" style="fill: #91b2d6; stroke: #64748b; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="406.4025" y="123.009" transform="rotate(-0 406.4025 123.009)">C5 — Kết hợp (31 lượt lỗi)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3d7736c008">
+   <rect x="182.16" y="161.856" width="626.4" height="291.456"/>
+  </clipPath>
+ </defs>
+</svg>

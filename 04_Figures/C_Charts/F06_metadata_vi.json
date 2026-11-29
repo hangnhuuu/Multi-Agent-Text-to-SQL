@@ -1,0 +1,96 @@
+{
+  "figure_id": "F06",
+  "version": 1,
+  "language": "vi",
+  "title": "Phân bổ thời gian xử lý trong C5",
+  "project": "MAC-SQL Lite v3.1",
+  "configuration": "C5",
+  "dataset": "Spider 1.0",
+  "samples": 300,
+  "model": "Qwen2.5-Coder-3B-Instruct",
+  "precision": "FP16",
+  "gpu": "Tesla T4",
+  "sources": [
+    {
+      "path": "results/analysis/final_visualization_v1/tables/T06_c5_agent_cost.csv",
+      "sha256": "94160c892d31e4f15fba066822324d9df01b122b07ac1e464dee93fcb5c364ec"
+    },
+    {
+      "path": "results/analysis/final_visualization_v1/tables/T13_runtime_accounting.csv",
+      "sha256": "95b1c8679f0966b74f4ab7591bfba8878e40a61716de5cba4753d03d161e100a"
+    },
+    {
+      "path": "results/analysis/final_visualization_v1/tables/T05_pipeline_runtime.csv",
+      "sha256": "a9216244e274d6d71484d733bb2e2b815bee6e6223ce66afa86dfae555299a6c"
+    }
+  ],
+  "source_columns": {
+    "component": "agent",
+    "seconds": "seconds",
+    "calls": "calls"
+  },
+  "results": [
+    {
+      "component": "Selector",
+      "model_calls": 300.0,
+      "total_seconds": 262.099,
+      "percentage": 7.1957221941
+    },
+    {
+      "component": "Decomposer",
+      "model_calls": 300.0,
+      "total_seconds": 2757.882,
+      "percentage": 75.7154842869
+    },
+    {
+      "component": "SQL Generator",
+      "model_calls": 300.0,
+      "total_seconds": 541.034,
+      "percentage": 14.8536635453
+    },
+    {
+      "component": "Refiner",
+      "model_calls": 31.0,
+      "total_seconds": 73.773,
+      "percentage": 2.0253797742
+    },
+    {
+      "component": "Thời gian chưa phân bổ",
+      "model_calls": null,
+      "total_seconds": 7.64,
+      "percentage": 0.2097501996
+    }
+  ],
+  "runtime_accounting": {
+    "total_model_calls": 931,
+    "component_seconds": 3634.7880000000005,
+    "pipeline_seconds": 3642.428,
+    "unattributed_seconds": 7.639999999999418,
+    "unattributed_percent": 0.2097501995921242
+  },
+  "limitations": [
+    "SQL Generator is a generation component, not a fourth agent.",
+    "Unattributed runtime is not assigned to any specific component.",
+    "The cause of unattributed runtime has not been established.",
+    "Runtime shares are descriptive for the observed C5 experiment."
+  ],
+  "outputs": {
+    "png": {
+      "file": "F06_C5_Agent_Cost_VI.png",
+      "dpi": 300,
+      "image_size": [
+        3815,
+        2361
+      ],
+      "sha256": "9827a7d0845322a1fb5f853d207bea17fdd252e9767a6560b1370331e0f6e1b2"
+    },
+    "svg": {
+      "file": "F06_C5_Agent_Cost_VI.svg",
+      "sha256": "b368a88f10496ee7bb1d7a2c00aa413fc38ec6523509c69d856ab5c7fecf4c1b"
+    }
+  },
+  "source_integrity": "PASS",
+  "model_inference_rerun": false,
+  "sql_execution_rerun": false,
+  "evaluation_rerun": false
+}
